@@ -1,7 +1,6 @@
 # ADC-Modeling-Analysis
 Dimensional Analysis and Scale Modeling of Antibody-Drug Conjugate Delivery Systems
 
-``` markdown
 
 ## Author
 Eva Beresin  
@@ -54,8 +53,6 @@ This MATLAB project performs dimensional analysis, non-dimensional pi group calc
 ---
 
 ## Instructions to Run
-1. Place the code into a `.m` file (e.g., `BMED3310_Computational_Project.m`).
-2. Ensure `ProjectDataGenerator.m` is located in your MATLAB path/working directory.
-3. Open MATLAB and execute the file script directly or press **Run** (F5).
+1. Put `ProjectDataGenerator.m` (provided by the course) on the MATLAB path.
+2. Run `BMED3310_Project.m`.
 
-```
